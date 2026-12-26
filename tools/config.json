@@ -1,0 +1,33 @@
+{
+ "n": 4630,
+ "name": "Maker Sewing & Textiles Planner",
+ "function": "Local maker sewing & textiles planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#f4d35e",
+ "layout": "bench",
+ "port": 46300,
+ "defaults": [
+  32.0,
+  8.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  15.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned sewing projects",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 96 C30 50 70 70 90 26\" fill=\"none\" stroke=\"#f4d35e\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"1 10\"/><circle cx=\"90\" cy=\"26\" r=\"7\" fill=\"none\" stroke=\"#f4d35e\" stroke-width=\"5\"/><path d=\"M26 30 h44 M26 46 h30\" stroke=\"#f4d35e\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
